@@ -9,8 +9,16 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        background: "#060608",
+        "secondary-bg": "#0B0B0F",
+        primary: "#E85D1A",
+        secondary: "#F5A623",
+        foreground: "#ffffff",
+      },
+      fontFamily: {
+        sans: ["var(--font-poppins)"],
+        editorial: ["var(--font-poppins)"],
+        body: ["var(--font-poppins)"],
       },
     },
   },
